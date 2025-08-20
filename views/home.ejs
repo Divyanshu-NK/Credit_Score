@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Main Page</title>
+   <style>
+      body {
+         font-family: Arial, sans-serif;
+         margin: 0;
+         padding: 0;
+         background-color: #fafafa;
+         color: #333;
+      }
+      header {
+         background-color: #4CAF50; /* Green background */
+         color: white; /* White text */
+         padding: 10px 20px; /* Padding */
+         text-align: center; /* Centered text */
+         box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+      nav {
+         display: flex; /* Flexbox for layout */
+         justify-content: center; /* Center items */
+         background-color: #333; /* Dark background */
+      }
+      nav ul {
+         list-style-type: none; /* Remove bullet points */
+         padding: 0; /* Remove padding */
+         margin: 0; /* Remove margin */
+         display: flex; /* Flexbox for horizontal layout */
+      }
+      nav ul li {
+         margin: 0 15px; /* Space between items */
+      }
+      nav ul li a {
+         color: white; /* White text */
+         text-decoration: none; /* Remove underline */
+         padding: 14px 20px; /* Padding for clickable area */
+         display: block; /* Block display for full area */
+      }
+      nav ul li a:hover {
+         background-color: #575757; /* Darker background on hover */
+         border-radius: 5px; /* Rounded corners */
+      }
+      @media (max-width: 600px) {
+         nav ul {
+            flex-direction: column; /* Stack items on small screens */
+         }
+         nav ul li {
+            margin: 5px 0; /* Space between stacked items */
+         }
+      }
+      /* Additional content styling */
+      main {
+         max-width: 900px;
+         margin: 30px auto;
+         padding: 0 20px;
+      }
+      section {
+         margin-bottom: 40px;
+      }
+      section h2 {
+         color: #4CAF50;
+         border-bottom: 2px solid #4CAF50;
+         padding-bottom: 8px;
+         margin-bottom: 15px;
+      }
+      p {
+         line-height: 1.6;
+      }
+      ul.features-list {
+         list-style-type: disc;
+         margin-left: 20px;
+      }
+   </style>
+</head>
+<body>
+   <header>
+      <h1>Credit Worthiness Prediction Platform</h1>
+   </header>
+   <nav>
+      <ul>
+         <li><a href="news.html">Real-Time News Integration</a></li>
+         <li><a href="cs.html">Credit Score Generator</a></li>
+         <li><a href="game2.html">Game Page</a></li>
+         <li><a href="forum.html">Discussion Forum</a></li>
+         <li><a href="predict.html">Prediction</a></li>
+         <li><a href="/logout">Logout</a></li>
+      </ul>
+   </nav>
+
+   <main>
+      <section>
+         <h2>Project Overview</h2>
+         <p>Welcome to the Farmer Credit Worthiness Prediction platform, designed to empower agricultural stakeholders with insights into farmers' financial creditworthiness. Our system leverages machine learning algorithms on comprehensive farm and environmental data to generate reliable credit scores, helping financial institutions make informed lending decisions and supporting farmers in accessing credit.</p>
+      </section>
+
+      <section>
+         <h2>Key Features</h2>
+         <ul class="features-list">
+            <li><strong>Real-Time News Integration:</strong> Stay updated with the latest agriculture and finance news that can impact credit evaluations.</li>
+            <li><strong>Accurate Credit Score Generator:</strong> Predict creditworthiness based on multiple factors including crop type, irrigation, and seasonal data.</li>
+            <li><strong>Interactive Game:</strong> Engage with educational games aimed at improving agricultural knowledge and financial literacy.</li>
+            <li><strong>Discussion Forum:</strong> Connect with peers and experts to discuss farming, credit, and market trends.</li>
+            <li><strong>Secure User Authentication:</strong> Protect user data with secure signup and signin functionalities.</li>
+            <li><strong>Data-Driven Predictions:</strong> Utilize advanced machine learning models to provide insightful credit scores tailored to farm specifics.</li>
+         </ul>
+      </section>
+
+      
+   </main>
+</body>
+</html>
